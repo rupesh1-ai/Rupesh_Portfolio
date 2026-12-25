@@ -22,3 +22,7 @@ Connect
 GitHub: https://github.com/rupesh1-ai
 LinkedIn: https://www.linkedin.com/in/k-r-rupesh-3a943542b
 LeetCode: https://leetcode.com/u/Rupesh987/
+
+
+License
+The code is released under the MIT License. My photo, name and personal details are not covered by it and may not be reused without permission.
