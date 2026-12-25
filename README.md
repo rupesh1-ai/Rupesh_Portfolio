@@ -1,2 +1,24 @@
-# Rupesh_Portfolio
-Personal portfolio of K R Rupesh, Python Developer and B.Tech CSE (AI &amp; Data Science) student. Animated scroll story, 3D skill globe and a "Who's watching?" view for recruiters and developers. Built with HTML, CSS, JavaScript and Canvas.
+K R Rupesh
+Python Developer | B.Tech CSE (AI & Data Science), Lovely Professional University
+
+Live portfolio: https://rupeshportfolio-five.vercel.app/
+
+About
+I am a B.Tech CSE student with hands-on experience in Python, web technologies, computer vision and application development.
+
+Experience
+Junior Python Developer Intern, YuvaIntern (Remote), August 2026 to present
+
+Projects
+Face Recognition Attendance System (Python, OpenCV, Streamlit, Pandas)
+CivicPulse
+VirtualKey
+ThockType
+
+Skills
+Python, SQL, C (learning), HTML, CSS, JavaScript, OpenCV, Streamlit, Pandas, Git, GitHub, Linux
+
+Connect
+GitHub: https://github.com/rupesh1-ai
+LinkedIn: https://www.linkedin.com/in/k-r-rupesh-3a943542b
+LeetCode: https://leetcode.com/u/Rupesh987/
